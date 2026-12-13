@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="open-protein-platform-logo-transparent-white.svg">
-    <img src="open-protein-platform-logo-transparent-ink.svg" alt="Open Protein Platform" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo/animation/open-protein-platform-loop-transparent-white.svg">
+    <img src="assets/logo/animation/open-protein-platform-loop-transparent-accent.svg" alt="Open Protein Platform" width="100%">
   </picture>
 </p>
 
